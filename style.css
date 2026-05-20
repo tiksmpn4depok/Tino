@@ -1,0 +1,31 @@
+body {
+    /* background-color: blanchedalmond; */
+    background-image: url(download\ \(2\).jpg);
+    background-repeat: no-repeat;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    
+}
+p {
+    text-align: justify;
+}
+
+.p1{
+    text-align: left;
+}
+.p2{
+    text-align: center;
+
+}
+.p3{
+    text-align: right;
+}
+.p4{
+    text-align: justify;
+    /* 1em = 16px */
+    text-indent: 2em;
+}
+
+.dec1 {
+    text-decoration:underline wavy red;
+    text-transform: uppercase;
+}
